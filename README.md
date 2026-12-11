@@ -2,7 +2,6 @@
 
 A practice repository for learning Git and GitHub.
 
-
 ## Local setup
 
 Open PowerShell in the folder where you want to keep the project, then run:
